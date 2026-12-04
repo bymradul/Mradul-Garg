@@ -14,4 +14,4 @@ I'm Mradul Garg, an aspiring Product Manager.
 I want to use GitHub to showcase my creativity through projects, improvise through feedback and scale them.
 
 ## Connect with me
-[My LinkedIn] https://www.linkedin.com/in/mradulgargg
+[[My LinkedIn]](https://www.linkedin.com/in/mradulgargg) 
