@@ -15,3 +15,5 @@ I want to use GitHub to showcase my creativity through projects, improvise throu
 
 ## Connect with me
 [[My LinkedIn]](https://www.linkedin.com/in/mradulgargg) 
+[[To find other accounts like X, Instagram and more]](https://linktr.ee/gargmradul) 
+
